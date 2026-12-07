@@ -1,3 +1,4 @@
+import os
 import json
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from pathlib import Path
@@ -33,5 +34,8 @@ class JobAPI(BaseHTTPRequestHandler):
 
 
 if __name__ == "__main__":
-    print("Job API running at http://127.0.0.1:8000/jobs")
-    HTTPServer(("127.0.0.1", 8000), JobAPI).serve_forever()
+    cloud_port = os.environ.get("PORT")
+    host = "0.0.0.0" if cloud_port else "127.0.0.1"
+    port = int(cloud_port) if cloud_port else 8000
+    print(f"Job API listening on {host}:{port}", flush=True)
+    HTTPServer((host, port), JobAPI).serve_forever()
