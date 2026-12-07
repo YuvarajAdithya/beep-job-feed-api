@@ -2,6 +2,10 @@
 
 A Python API for searching the starter job feed by city and title. It returns fresher roles by default, newest first.
 
+## Live demo
+
+[Try the Pune analyst search on Render](https://beep-job-feed-api-lh1d.onrender.com/jobs?city=Pune&q=analyst). The free instance can take about a minute to wake up after inactivity.
+
 ## Run locally
 
     python api.py
