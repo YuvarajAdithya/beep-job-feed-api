@@ -1,4 +1,16 @@
-# job-feed-starter (practice repo for a hiring task)
+# Beep Job Feed API
 
-A small Python job feed. `jobfeed/feed.py` cleans `data/jobs.json` (325 fictional posts) into a fresher-only feed.
-Run the tests: `pip install pytest && pytest -q`. Three tests fail today. See `ISSUE.md`.
+A Python API for searching the starter job feed by city and title. It returns fresher roles by default, newest first.
+
+## Run locally
+
+    python api.py
+
+Open `http://127.0.0.1:8000/jobs?city=Pune&q=analyst` in your browser. No extra packages are needed to run the API.
+
+## Run tests
+
+    python -m pip install pytest
+    python -m pytest -q
+
+All three starter tests pass. See `NOTES.md` for what changed.
